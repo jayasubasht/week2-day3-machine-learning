@@ -1,0 +1,5 @@
+Model,Scaling,Accuracy
+KNN,Without Scaling,0.9122807017543859
+KNN,With Scaling,0.956140350877193
+Decision Tree,Without Scaling,0.9122807017543859
+Decision Tree,With Scaling,0.9122807017543859
